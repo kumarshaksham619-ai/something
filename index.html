@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Hub Mobile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Fast social access</p>
+      <h1>Social Hub Mobile</h1>
+      <p class="subtitle">
+        Open your favorite social platforms from one place. The layout is tuned for
+        mobile and desktop so you can browse comfortably on any screen.
+      </p>
+      <div class="hero-actions">
+        <a href="#links" class="btn btn-primary">Browse social apps</a>
+        <button id="togglePhone" class="btn btn-secondary" type="button">Switch to mobile view</button>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <span>📱</span>
+      <div>
+        <strong>Mobile-ready</strong>
+        <p>Responsive design with a phone-style preview.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary-grid">
+      <article>
+        <h2>All your socials in one place</h2>
+        <p>Jump directly to Facebook, Instagram, YouTube, WhatsApp, Telegram, and more.</p>
+      </article>
+      <article>
+        <h2>Mobile-first experience</h2>
+        <p>The page adapts to small screens and includes a phone-style view for quick access.</p>
+      </article>
+      <article>
+        <h2>Easy to customize</h2>
+        <p>You can add more links or replace the existing ones in minutes.</p>
+      </article>
+    </section>
+
+    <section id="links" class="social-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Socials</p>
+          <h2>Quick access links</h2>
+        </div>
+        <p>Tap any icon to open the platform in a new tab.</p>
+      </div>
+
+      <div class="social-grid">
+        <a href="https://www.facebook.com" target="_blank" rel="noreferrer" class="social-card facebook">
+          <span class="icon">f</span>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.instagram.com" target="_blank" rel="noreferrer" class="social-card instagram">
+          <span class="icon">◎</span>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.youtube.com" target="_blank" rel="noreferrer" class="social-card youtube">
+          <span class="icon">▶</span>
+          <span>YouTube</span>
+        </a>
+        <a href="https://web.whatsapp.com" target="_blank" rel="noreferrer" class="social-card whatsapp">
+          <span class="icon">⌘</span>
+          <span>WhatsApp</span>
+        </a>
+        <a href="https://web.telegram.org" target="_blank" rel="noreferrer" class="social-card telegram">
+          <span class="icon">✈</span>
+          <span>Telegram</span>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noreferrer" class="social-card twitter">
+          <span class="icon">𝕏</span>
+          <span>X / Twitter</span>
+        </a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="social-card linkedin">
+          <span class="icon">in</span>
+          <span>LinkedIn</span>
+        </a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noreferrer" class="social-card tiktok">
+          <span class="icon">♪</span>
+          <span>TikTok</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="phone-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Preview</p>
+          <h2>Mobile view</h2>
+        </div>
+        <p>Use the phone preview to see how the hub looks in a mobile-style frame.</p>
+      </div>
+
+      <div class="phone-wrapper">
+        <div class="phone-frame" id="phoneFrame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-header">
+              <span>Social Hub</span>
+              <span>10:24</span>
+            </div>
+            <div class="phone-app-grid">
+              <a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+              <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://web.whatsapp.com" target="_blank" rel="noreferrer">WhatsApp</a>
+              <a href="https://www.youtube.com" target="_blank" rel="noreferrer">YouTube</a>
+              <a href="https://web.telegram.org" target="_blank" rel="noreferrer">Telegram</a>
+              <a href="https://twitter.com" target="_blank" rel="noreferrer">X</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for quick access on mobile and desktop — open links, stay connected, and browse faster.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
